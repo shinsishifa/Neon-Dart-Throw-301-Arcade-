@@ -1,0 +1,6 @@
+name: neon_dart_301
+description: A cyberpunk 301 arcade dart game built in pure Dart for the web.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'

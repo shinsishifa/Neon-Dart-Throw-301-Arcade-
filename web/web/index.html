@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neon Dart 301 — Dart Web Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.dart.js"></script>
+</head>
+<body>
+
+  <div class="game-container">
+    <div class="hud">
+      <div>Score: <span id="scoreDisplay">301</span></div>
+      <div>Darts: <span id="dartsDisplay">0</span></div>
+      <div>Best: <span id="bestDisplay">--</span></div>
+    </div>
+
+    <canvas id="dartCanvas" width="460" height="460"></canvas>
+
+    <div class="status-bar" id="statusText">Click or Press SPACE to lock X-axis!</div>
+
+    <div id="startScreen" class="overlay">
+      <h1>NEON DART 301</h1>
+      <p>Count down from 301 to exactly 0! Lock the horizontal and vertical crosshairs to throw your dart.</p>
+      <button id="startBtn" class="btn">Start Match</button>
+    </div>
+
+    <div id="gameOverScreen" class="overlay hidden">
+      <h1>CHECKOUT!</h1>
+      <p id="overText">You cleared 301!</p>
+      <button id="restartBtn" class="btn">Play Again</button>
+    </div>
+  </div>
+
+</body>
+</html>
